@@ -9,8 +9,8 @@
         "firstname": "samara",
         "secondname": "",
         "url": "samara.blackrussia.online",
-        "ip": "178.130.53.58",
-        "port": "1789"
+        "ip": "80.242.59.112",
+        "port": "2769"
     },
     {
         "online": "103",
@@ -22,8 +22,9 @@
         "firstname": "volgograd",
         "secondname": "",
         "url": "volgograd.blackrussia.online",
-        "ip": "178.130.53.58",
-        "port": "1789"
+        "ip": "80.242.59.112",
+        "port": "2769"
     }
 ]
+
 

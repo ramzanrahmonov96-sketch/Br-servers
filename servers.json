@@ -11,7 +11,6 @@
         "url": "samara.blackrussia.online",
         "ip": "178.130.53.58",
         "port": "1789"
-
     },
     {
         "online": "103",
@@ -23,8 +22,8 @@
         "firstname": "volgograd",
         "secondname": "",
         "url": "volgograd.blackrussia.online",
-        "ip": "178.130.53.58"
+        "ip": "178.130.53.58",
         "port": "1789"
-
     }
 ]
+

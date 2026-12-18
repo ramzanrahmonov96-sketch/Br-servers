@@ -1,30 +1,18 @@
 [
-    {
-        "online": "100",
-        "maxonline": "1000",
-        "color": "FF0000",
-        "x2": "true",
-        "key": "1424",
-        "name": "samara",
-        "firstname": "samara",
-        "secondname": "",
-        "url": "samara.blackrussia.online",
-        "ip": "80.242.59.112",
-        "port": "2769"
-    },
-    {
-        "online": "103",
-        "maxonline": "1000",
-        "color": "FFFFFF",
-        "x2": "true",
-        "key": "1424",
-        "name": "volgograd",
-        "firstname": "volgograd",
-        "secondname": "",
-        "url": "volgograd.blackrussia.online",
-        "ip": "80.242.59.112",
-        "port": "2769"
-    }
+  {
+    "online": "0",
+    "maxonline": "100",
+    "color": "FF0000",
+    "x2": "true",
+    "key": "1424",
+    "name": "samara",
+    "firstname": "samara",
+    "secondname": "",
+    "url": "samara.blackrussia.online",
+    "ip": "80.242.59.112",
+    "port": "2769"
+  }
 ]
+
 
 
